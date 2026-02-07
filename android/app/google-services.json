@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042314744480",
+    "project_id": "admin-panel-176d5",
+    "storage_bucket": "admin-panel-176d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042314744480:android:995ca98499ce8b40a3efc5",
+        "android_client_info": {
+          "package_name": "com.frontendecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGzlNETMSftT3qAhAWjPnlkKtUmy_meUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
